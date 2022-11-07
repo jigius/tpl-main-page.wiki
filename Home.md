@@ -1,1 +1,1 @@
-Welcome to the tpl-main-page wiki!
+Информация для исполнителя верстки
